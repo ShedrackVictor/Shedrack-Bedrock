@@ -6,13 +6,7 @@ An AWS alerting pipeline that emails you when a CloudWatch alarm fires, with an 
 
 ## Architecture
 
-```mermaid
-flowchart LR
-  A[CloudWatch alarm] --> B[EventBridge] --> C[Lambda]
-  C <--> D[Amazon Bedrock]
-  C --> E[SNS] --> F[Email]
-  C -.-> G[CloudWatch Logs]
-```
+![Architecture](architecture.svg)
 
 ## How it works
 
