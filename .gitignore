@@ -3,3 +3,4 @@
 *.tfvars
 function.zip
 out.json
+*:Zone.Identifier
